@@ -1,0 +1,26 @@
+---
+title: 在 Sealos 上部署 Dify
+description: 通过 Sealos 应用商店模板部署 Dify 及其托管依赖项。
+---
+
+> 本文档由 AI 自动翻译。如有任何不准确之处，请参考 [英文原版](/en/self-host/deploy/platform-guides/sealos)。
+
+Sealos 社区模板会部署 Dify 1.15.0、PostgreSQL、Redis、Weaviate、Sandbox、Plugin Daemon 和持久化存储。
+
+<Card title="在 Sealos 应用商店中打开 Dify" icon="rocket" href="https://sealos.io/products/app-store/dify" horizontal>
+  通过一个模板配置并部署完整的 Dify 服务栈。
+</Card>
+
+## 部署 Dify
+
+1. 打开模板并选择 **部署**。
+2. 设置 `init_password`，用于初始管理员配置。
+3. 保留本地持久化存储，或启用 `enable_s3_storage` 以创建私有 S3 兼容存储桶。
+4. 等待所有组件就绪，然后打开生成的 Dify 网址。
+5. 使用第 2 步中的密码完成管理员配置。
+
+模板会生成服务凭据，并将其注入相关组件。PostgreSQL、Redis、Weaviate 和应用文件均使用持久化存储。
+
+<Info>
+  模板固定使用 Dify 1.15.0。如需新版 Dify 的功能，请在部署前检查页面显示的版本。
+</Info>

@@ -1,0 +1,26 @@
+---
+title: Sealos に Dify をデプロイする
+description: Sealos App Store テンプレートを使用して、Dify とマネージド依存サービスをデプロイします。
+---
+
+> このドキュメントは AI によって自動翻訳されています。不正確な部分がある場合は、[英語版](/en/self-host/deploy/platform-guides/sealos) を参照してください。
+
+Sealos コミュニティテンプレートは、Dify 1.15.0、PostgreSQL、Redis、Weaviate、Sandbox、Plugin Daemon、および永続ストレージをデプロイします。
+
+<Card title="Sealos App Store で Dify を開く" icon="rocket" href="https://sealos.io/products/app-store/dify" horizontal>
+  1 つのテンプレートで Dify スタックを設定してデプロイします。
+</Card>
+
+## Dify をデプロイする
+
+1. テンプレートを開き、**デプロイ**を選択します。
+2. 初期管理者設定用の `init_password` を設定します。
+3. ローカル永続ストレージを使用するか、`enable_s3_storage` を有効にしてプライベートな S3 互換バケットを作成します。
+4. すべてのコンポーネントが準備完了になるまで待ち、生成された Dify URL を開きます。
+5. 手順 2 のパスワードを使用して管理者設定を完了します。
+
+テンプレートはサービス認証情報を生成し、関連するコンポーネントに設定します。PostgreSQL、Redis、Weaviate、およびアプリケーションファイルには永続ストレージが使用されます。
+
+<Info>
+  テンプレートは Dify 1.15.0 に固定されています。新しい Dify リリースの機能が必要な場合は、デプロイ前に表示されるバージョンを確認してください。
+</Info>

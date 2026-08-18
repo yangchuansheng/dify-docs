@@ -1,0 +1,24 @@
+---
+title: Deploy Dify on Sealos
+description: Deploy Dify with managed dependencies through a Sealos App Store template.
+---
+
+The Sealos community template deploys Dify 1.15.0 with PostgreSQL, Redis, Weaviate, Sandbox, Plugin Daemon, and persistent storage.
+
+<Card title="Open Dify in the Sealos App Store" icon="rocket" href="https://sealos.io/products/app-store/dify" horizontal>
+  Configure and deploy the Dify stack from one template.
+</Card>
+
+## Deploy Dify
+
+1. Open the template and select **Deploy**.
+2. Set `init_password` for the initial administrator setup.
+3. Keep local persistent storage, or enable `enable_s3_storage` to provision a private S3-compatible bucket.
+4. Wait for all components to become ready, and then open the generated Dify URL.
+5. Complete the administrator setup with the password from step 2.
+
+The template generates service credentials and injects them into the relevant components. PostgreSQL, Redis, Weaviate, and application files use persistent storage.
+
+<Info>
+  The template pins Dify 1.15.0. Check the displayed version before deployment when you need features from a newer Dify release.
+</Info>

@@ -725,6 +725,7 @@
                     "group": "Platform Guides",
                     "pages": [
                       "en/self-host/deploy/platform-guides/bt-panel",
+                      "en/self-host/deploy/platform-guides/sealos",
                       "en/self-host/deploy/platform-guides/dify-premium"
                     ],
                     "icon": "map"
@@ -2117,6 +2118,7 @@
                     "group": "平台指南",
                     "pages": [
                       "zh/self-host/deploy/platform-guides/bt-panel",
+                      "zh/self-host/deploy/platform-guides/sealos",
                       "zh/self-host/deploy/platform-guides/dify-premium"
                     ],
                     "icon": "map"
@@ -3509,6 +3511,7 @@
                     "group": "プラットフォームガイド",
                     "pages": [
                       "ja/self-host/deploy/platform-guides/bt-panel",
+                      "ja/self-host/deploy/platform-guides/sealos",
                       "ja/self-host/deploy/platform-guides/dify-premium"
                     ],
                     "icon": "map"
